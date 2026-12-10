@@ -1,0 +1,11 @@
+gender,"math score","reading score","writing score",total_score,average_score
+female,0,17,10,27,9
+female,8,24,23,55,18.33
+male,30,24,15,69,23
+male,28,23,19,70,23.33
+male,30,26,22,78,26
+female,18,32,28,78,26
+female,29,29,30,88,29.33
+female,19,38,32,89,29.67
+female,24,38,27,89,29.67
+male,35,28,27,90,30
