@@ -45,6 +45,13 @@ The dashboard includes:
 - Group-wise performance
 - Test preparation and lunch type analysis
 - Interactive slicers and Smart Narrative insights
+- [View Student Performance Dashboard (PDF)](powerbi/Student_Performance_Dashboard.pdf)
+
+**Dashboard includes:**
+- 4 KPI Cards
+- 5 Interactive Slicers (PDF mein static)
+- 7 Analytical Charts
+- Smart Narrative Insights
 
 ## Key Findings
 The analysis examines relationships between student academic scores and factors such as gender, parental education, test preparation, and lunch type.
